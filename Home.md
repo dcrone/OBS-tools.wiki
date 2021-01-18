@@ -10,7 +10,7 @@ Displays HH:MM:SS until it is within an hour, then changes to MM:SS.
 When time is reached, stops counting for a while before it resets and starts counting again to the same time the next day.
 
 
-**date**
+**current-date**
 
 Simply displays the current system date. Default format is "Jan 1, 2021"
 
